@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.identity {
+    background-color: black;
+    color: white;
+    width: 100%;
+    padding: 20px 0;
+    text-align: left;
+}
+
+.identity h1 {
+    margin: 0 0 20px;
+    padding-left: 20px;
+}
+
+.identity-profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.identity img {
+    display: block;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin-left: auto;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-row img {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.profile,
+.education,
+.skills {
+    padding: 20px 40px;
+}
+
+.profile {
+    text-align: justify;
+}
+
+.contact-info {
+    display: block;
+    margin: 0;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+.contact-info:hover,
+.education a:hover {
+    text-decoration: underline;
+}
+
+.profile h2,
+.education h2,
+.education h3,
+.profile p,
+.education p,
+.education a,
+.skills h2,
+.skills li {
+    text-align: left;
+}
+
+.profile h2 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.profile p {
+    margin: 0;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.education {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.education h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.education h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.education a,
+.education p {
+    margin: 0;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+}
+
+.education a {
+    color: black;
+}
+
+.skills {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.skills h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.skills ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.skills li {
+    margin: 0 0 6px;
+    font-size: 16px;
+}
